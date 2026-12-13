@@ -1,6 +1,6 @@
 class Book:
     # 1. Define __init__(self, title, author, year, key, status="Want to Read"):
-    def __init__ (self, title, author, year, key, status):
+    def __init__ (self, title, author, year, key,status="Want to read"):
         self.title=title
         self.author=author
         self.year=year
@@ -19,7 +19,7 @@ class Book:
     # 3. Define __str__(self) -> str:
     # Return a readable string: f"[{self.status}] {self.title} by {self.author} ({self.year})"
     def __str__(self):
-        return print(f"{self.title} by {self.author} in {self.year} and the status is {self.status}")
+        return f"{self.title} by {self.author} in {self.year} and the status is {self.status}"
 
 # book=Book("Dune","haris",2002,"88us","completed")
 # print(book.to_dict())
