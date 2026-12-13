@@ -68,3 +68,9 @@ class ReadingList:
             return True
         else:
             return False
+# read=ReadingList()
+# if not read.books:
+#     print("The List is empty")
+# else:
+#     for i, books in enumerate(read.books, start=1):
+#         print(f"{i} {books}")

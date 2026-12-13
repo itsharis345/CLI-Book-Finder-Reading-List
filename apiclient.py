@@ -41,6 +41,14 @@ def search_books(query:str, limit:int=5):
     except Exception as e:
         print(e)
         return[]
+# i=1
+# search=search_books("Gjhsj", 5)
+# for item in search:
+#     print(f"{i} Book: {item["title"]}")
+#     print(f"Author: {item["author"]}")
+#     print(f"Year: {item["year"]}")
+#     print("")
+#     i+=1
     
 
 
